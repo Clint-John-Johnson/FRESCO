@@ -12,7 +12,7 @@ class Employee:
 
 e1=Employee("Kevin",3)
 e2=Employee("Jason",6)
-print(e1.__dict__)
+
 print(e2.smile_check())
 
 
