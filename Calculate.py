@@ -1,9 +1,10 @@
 class Employee:
     count=0
-    def __init__(self,name,smile_meter,designation):
+    def __init__(self,name,smile_meter,designation,state):
         self.name=name
         self.smile_meter=smile_meter
         self.designation=designation
+        self.state=state
         Employee.count+=1
 
     def smile_check(self):
@@ -13,8 +14,8 @@ class Employee:
 
 
 
-e1=Employee("Kevin",3,"testing")
-e2=Employee("Jason",6,"development")
+e1=Employee("Kevin",4,"testing","present")
+e2=Employee("Jason",6,"development","idle")
 print(Employee.count)
 print(e2.smile_check())
 
